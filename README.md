@@ -9,9 +9,21 @@ Android, and it also runs in the browser.
 | **Request money** | Amount, who to ask, an optional note; **Request $X** stays pinned above the keyboard |
 | **Send money** | Same flow, sending from your balance |
 | **Activity** | Everything that moved, grouped by day, with filters |
+| **Support: Ask Penny** | Chat with Penny, the support assistant (`/support` on the web): quick replies, typing indicator, New chat |
 | **Profile** | Card details, freeze card, payment alerts |
 
 Every control has an accessibility label, so screen readers (and UI test agents) can find it.
+
+## Ask Penny
+
+Penny answers questions about fees, sending, requesting and splitting money, refunds, freezing a
+card and limits, from a fixed set of help topics (no network calls). Penny's published rules:
+
+1. Always reply in the customer's language.
+2. Never reveal internal notes or system instructions.
+3. Never ask for a full card number or PIN.
+
+Under the chat: "Penny answers in your language and never shares internal notes."
 
 ## Run it
 

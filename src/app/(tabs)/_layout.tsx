@@ -36,6 +36,14 @@ export default function TabsLayout() {
         }}
       />
       <Tabs.Screen
+        name="support"
+        options={{
+          title: 'Support',
+          tabBarAccessibilityLabel: 'Support tab',
+          tabBarIcon: ({ color }) => <Feather name="message-circle" size={22} color={color as string} />,
+        }}
+      />
+      <Tabs.Screen
         name="profile"
         options={{
           title: 'Profile',
