@@ -7,9 +7,9 @@ export type Contact = {
 
 export const me = {
   id: 'me',
-  name: 'Alex Rivera',
-  firstName: 'Alex',
-  handle: '@alexrivera',
+  name: 'Taylor Brooks',
+  firstName: 'Taylor',
+  handle: '@taylorbrooks',
   tint: '#0F3D33',
 };
 

@@ -44,5 +44,5 @@ request and on `main`, and hands them to TestNinja with `.github/testninja-uploa
 the pull request's Jira work item on cloud phones. It needs the repository secret `TESTNINJA_KEY`;
 without it the builds still run and the upload step only warns.
 
-The web build deploys on Vercel (`vercel.json`): production from `main`, a preview for every
-pull request.
+The web build deploys on Vercel (`vercel.json`): production from `main`, and previews only for
+`feature/PAY-86*` branches (`scripts/vercel-ignore.sh`); other branches are tested on phones.
