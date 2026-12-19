@@ -21,6 +21,7 @@ export default function RootLayout() {
           <Stack.Screen name="(tabs)" />
           <Stack.Screen name="request" />
           <Stack.Screen name="send" />
+          <Stack.Screen name="split" />
           <Stack.Screen name="done" options={{ gestureEnabled: false, animation: 'fade' }} />
         </Stack>
       </View>
