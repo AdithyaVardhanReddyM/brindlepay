@@ -44,3 +44,5 @@ example
 build/
 *.apk
 *.app.zip
+.vercel
+.env*
