@@ -8,6 +8,10 @@ on:
   push:
     branches: [main]
 
+concurrency:
+  group: testninja-${{ github.ref }}
+  cancel-in-progress: true
+
 env:
   TESTNINJA_KEY: ${{ secrets.TESTNINJA_KEY }}
   ENDPOINT: https://testninja-backend-958932356400.us-east4.run.app
@@ -31,6 +35,12 @@ jobs:
       - run: npx expo prebuild -p android --no-install
       - name: Build the APK
         run: cd android && ./gradlew assembleRelease --no-daemon -q
+      - name: Keep the APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: brindlepay-android
+          path: android/app/build/outputs/apk/release/app-release.apk
+          retention-days: 7
       - name: Send the build to TestNinja
         run: bash .github/testninja-upload.sh android android/app/build/outputs/apk/release/app-release.apk || echo "::warning::TestNinja did not get the Android build"
 
@@ -47,5 +57,11 @@ jobs:
           cd ios
           xcodebuild -workspace Brindlepay.xcworkspace -scheme Brindlepay -configuration Release \
             -sdk iphonesimulator -derivedDataPath ../build -quiet CODE_SIGNING_ALLOWED=NO
+      - name: Keep the simulator app
+        uses: actions/upload-artifact@v4
+        with:
+          name: brindlepay-ios-simulator
+          path: build/Build/Products/Release-iphonesimulator/Brindlepay.app
+          retention-days: 7
       - name: Send the build to TestNinja
         run: bash .github/testninja-upload.sh ios build/Build/Products/Release-iphonesimulator/Brindlepay.app || echo "::warning::TestNinja did not get the iPhone build"
