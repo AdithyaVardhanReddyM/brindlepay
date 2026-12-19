@@ -14,7 +14,7 @@ export default function TabsLayout() {
         tabBarStyle: {
           backgroundColor: colors.surface,
           borderTopColor: colors.line,
-          ...(Platform.OS === 'web' ? { height: 64, paddingTop: 6, paddingBottom: 8 } : null),
+          ...(Platform.OS === 'web' ? { height: 70, paddingTop: 6, paddingBottom: 12 } : null),
         },
         tabBarLabelStyle: { fontSize: 12, fontWeight: '600', fontFamily },
         sceneStyle: { backgroundColor: colors.bg },
