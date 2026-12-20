@@ -5,9 +5,10 @@ Android, and it also runs in the browser.
 
 | Screen | What it does |
 |---|---|
-| **Home** | Balance, quick actions (**Send**, **Request**) and recent activity |
+| **Home** | Balance, quick actions (**Send**, **Request**, **Split**) and recent activity |
 | **Request money** | Amount, who to ask, an optional note; **Request $X** stays pinned above the keyboard |
 | **Send money** | Same flow, sending from your balance |
+| **Split a bill** | Bill total, who was there (you, Maya and Jordan by default), each person's share split evenly, "Adds up to" and **Request $X from N people** |
 | **Activity** | Everything that moved, grouped by day, with filters |
 | **Profile** | Card details, freeze card, payment alerts |
 

@@ -10,11 +10,12 @@ import { me } from '@/data/people';
 import { formatCents } from '@/lib/money';
 import { colors, radius, space, type } from '@/lib/theme';
 
-type QuickAction = { label: string; icon: 'arrow-up-right' | 'arrow-down-left' | 'users'; href: Href; hint: string };
+type QuickAction = { label: string; icon: 'arrow-up-right' | 'arrow-down-left' | 'divide'; href: Href; hint: string };
 
 const quickActions: QuickAction[] = [
   { label: 'Send', icon: 'arrow-up-right', href: '/send', hint: 'Send money to a friend' },
   { label: 'Request', icon: 'arrow-down-left', href: '/request', hint: 'Request money from a friend' },
+  { label: 'Split', icon: 'divide', href: '/split', hint: 'Split a bill with friends' },
 ];
 
 function greeting() {
